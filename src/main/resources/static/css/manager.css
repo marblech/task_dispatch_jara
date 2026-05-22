@@ -1,0 +1,126 @@
+.manager-page {
+    min-height: 100vh;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 22px 28px;
+    background: linear-gradient(135deg, #134e4a, #0f766e);
+    color: #fff;
+    box-shadow: 0 10px 25px rgba(15, 118, 110, 0.18);
+}
+
+.topbar h1 {
+    margin: 4px 0 0;
+    font-size: 28px;
+}
+
+.topbar-kicker {
+    margin: 0;
+    opacity: 0.78;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.user-info {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.page-shell {
+    padding: 24px 28px 32px;
+}
+
+.panel {
+    background: rgba(255, 255, 255, 0.96);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+    overflow: hidden;
+}
+
+.panel-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 12px;
+    padding: 22px 24px 16px;
+    border-bottom: 1px solid var(--border);
+}
+
+.panel-head h2 {
+    margin: 0 0 6px;
+    font-size: 22px;
+}
+
+.panel-head p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1180px;
+}
+
+th,
+td {
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+    font-size: 14px;
+}
+
+th {
+    background: #f8fafc;
+    font-weight: 700;
+    color: #334155;
+}
+
+tbody tr:hover {
+    background: #f8fffe;
+}
+
+.empty-row {
+    text-align: center;
+    color: var(--muted);
+}
+
+.row-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.danger-button {
+    background: #fff7ed;
+    color: var(--danger);
+}
+
+@media (max-width: 960px) {
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .panel-head {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

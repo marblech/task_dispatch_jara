@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>任务服务管理</title>
+    <link rel="stylesheet" href="/css/app.css">
+    <link rel="stylesheet" href="/css/manager.css">
+</head>
+<body class="manager-page">
+    <header class="topbar">
+        <div>
+            <p class="topbar-kicker">Task Dispatch</p>
+            <h1>任务服务管理</h1>
+        </div>
+        <div class="topbar-actions">
+            <span id="userInfo" class="user-info"></span>
+            <button id="refreshButton" class="secondary-button" type="button">刷新</button>
+            <button id="logoutButton" class="secondary-button" type="button">退出登录</button>
+        </div>
+    </header>
+
+    <main class="page-shell">
+        <section class="panel">
+            <div class="panel-head">
+                <div>
+                    <h2>任务列表</h2>
+                    <p>查看当前任务，并执行结束或重启操作。</p>
+                </div>
+                <p id="tableMessage" class="table-message"></p>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>任务ID</th>
+                            <th>任务名称</th>
+                            <th>UDP端口</th>
+                            <th>创建时间</th>
+                            <th>视频端口</th>
+                            <th>摄像机IP</th>
+                            <th>摄像机用户名</th>
+                            <th>摄像机密码</th>
+                            <th>视频URL</th>
+                            <th>事件端口</th>
+                            <th>操作</th>
+                        </tr>
+                    </thead>
+                    <tbody id="taskTableBody">
+                        <tr>
+                            <td colspan="11" class="empty-row">加载中...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="/js/manager.js"></script>
+</body>
+</html>
